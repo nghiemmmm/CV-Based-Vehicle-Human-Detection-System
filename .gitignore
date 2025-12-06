@@ -1,0 +1,5 @@
+# ignore large files
+*.pt
+*.rar
+weight/
+data/Dataset.rar
