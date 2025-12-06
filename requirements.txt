@@ -1,0 +1,22 @@
+matplotlib>=3.2.2
+numpy>=1.18.5
+opencv-python>=4.1.2
+Pillow>=7.1.2
+PyYAML>=5.3.1
+requests>=2.23.0
+scipy>=1.4.1
+torch>=1.7.0
+torchvision>=0.8.1
+ensemble-boxes
+tqdm>=4.41.0
+tensorboard>=2.4.1
+# Wandb (optional)
+# wandb
+# Pycocotools (optional)
+# pycocotools>=2.0
+# ONNX (optional)
+# onnx>=1.8.0
+# onnx-simplifier>=0.3.6
+# CoreML (optional)
+# coremltools>=4.1
+# scikit-learn==0.19.2 # for coreml quantization
